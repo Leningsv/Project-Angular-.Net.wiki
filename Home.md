@@ -6,5 +6,8 @@ http://work.smarchal.com/twbscolor/css/1972b8b5bed9ecf0f1fbffbb1
 **Date TimePicker**
 https://github.com/atais/angular-eonasdan-datetimepicker
 
+**Select**
+Nuget ui-select  https://github.com/angular-ui/ui-select/tree/v0.19.5
+
 Nota importar al final el ccss para obtener resultados
 

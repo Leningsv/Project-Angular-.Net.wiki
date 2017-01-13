@@ -18,5 +18,8 @@ https://github.com/likeastore/ngDialog
 **Tiempo**
 https://github.com/urish/angular-moment
 
+**Agular WebServices - Soap**
+https://github.com/andrewmcgivery/angular-soap
+
 **Nota:** importar al final el ccss para obtener resultados
 

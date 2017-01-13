@@ -12,5 +12,8 @@ Nuget ui-select  https://github.com/angular-ui/ui-select/tree/v0.19.5
 **Validaciones**
 https://scotch.io/tutorials/angularjs-form-validation
 
-Nota importar al final el ccss para obtener resultados
+**PopPup, Dialogos y Modales**
+https://github.com/likeastore/ngDialog
+
+**Nota:** importar al final el ccss para obtener resultados
 

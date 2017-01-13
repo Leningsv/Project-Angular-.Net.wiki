@@ -15,5 +15,8 @@ https://scotch.io/tutorials/angularjs-form-validation
 **PopPup, Dialogos y Modales**
 https://github.com/likeastore/ngDialog
 
+**Tiempo**
+https://github.com/urish/angular-moment
+
 **Nota:** importar al final el ccss para obtener resultados
 

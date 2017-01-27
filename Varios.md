@@ -18,4 +18,4 @@ http://angularjs.jqueryrain.com/angular-material-style-sidenav-menu/
 
 
 Mew
-http://www.pokemon.com/us/pokemon-video-games/pokemon-omega-ruby-and-pokemon-alpha-sapphire/
+http://www.pokemon.com/us/pokemon-news/a-special-item-for-pokemon-bank-subscribers/

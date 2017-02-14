@@ -10,7 +10,7 @@ https://github.com/atais/angular-eonasdan-datetimepicker
 Nuget ui-select  https://github.com/angular-ui/ui-select/tree/v0.19.5
 
 **Validaciones**
-https://scotch.io/tutorials/angularjs-form-validation
+http://plnkr.co/edit/ZAaObu?p=preview
 
 **PopPup, Dialogos y Modales**
 https://github.com/likeastore/ngDialog

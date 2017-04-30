@@ -24,5 +24,18 @@ https://github.com/andrewmcgivery/angular-soap
 **Coneccion Postgrest**
 https://marketplace.visualstudio.com/items?itemName=RojanskyS.NpgsqlPostgreSQLIntegration
 
+** Serializacion y Referencia circular**
+https://forums.asp.net/t/2057281.aspx?The+ObjectContent+1+type+failed+to+serialize+the+response+body+for+content+type+application+json+charset+utf+8+
+
+           //Evito las referencias circulares al trabajar con Entity FrameWork         
+            //config.Formatters.JsonFormatter.SerializerSettings.ReferenceLoopHandling = 
+           Newtonsoft.Json.ReferenceLoopHandling.Serialize;
+            //config.Formatters.JsonFormatter.SerializerSettings.PreserveReferencesHandling = 
+            Newtonsoft.Json.PreserveReferencesHandling.Objects;
+            //Serializacion
+            var json = config.Formatters.JsonFormatter;
+            json.SerializerSettings.PreserveReferencesHandling = Newtonsoft.Json.PreserveReferencesHandling.Objects;
+            config.Formatters.Remove(config.Formatters.XmlFormatter);
+
 **Nota:** importar al final el ccss para obtener resultados
 

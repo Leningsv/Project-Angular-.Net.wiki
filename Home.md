@@ -24,6 +24,9 @@ https://github.com/andrewmcgivery/angular-soap
 **Coneccion Postgrest**
 https://marketplace.visualstudio.com/items?itemName=RojanskyS.NpgsqlPostgreSQLIntegration
 
+**Get Parameters from URL y Varios**
+https://docs.angularjs.org/api/ng/service/$location
+
 ** Serializacion y Referencia circular**
 https://forums.asp.net/t/2057281.aspx?The+ObjectContent+1+type+failed+to+serialize+the+response+body+for+content+type+application+json+charset+utf+8+
 

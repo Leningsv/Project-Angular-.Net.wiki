@@ -28,8 +28,8 @@ https://marketplace.visualstudio.com/items?itemName=RojanskyS.NpgsqlPostgreSQLIn
 https://docs.angularjs.org/api/ng/service/$location
 
 **block loading**
-       https://github.com/McNull/angular-block-ui
-       http://angular-block-ui.nullest.com/#!/examples/manual-blocking-examples
+           https://github.com/McNull/angular-block-ui
+           http://angular-block-ui.nullest.com/#!/examples/manual-blocking-examples
 
 ** Serializacion y Referencia circular**
 https://forums.asp.net/t/2057281.aspx?The+ObjectContent+1+type+failed+to+serialize+the+response+body+for+content+type+application+json+charset+utf+8+

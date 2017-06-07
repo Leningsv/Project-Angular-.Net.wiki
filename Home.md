@@ -29,6 +29,7 @@ https://docs.angularjs.org/api/ng/service/$location
 
 **block loading**
 https://github.com/McNull/angular-block-ui
+
 http://angular-block-ui.nullest.com/#!/examples/manual-blocking-examples
 
 ** Serializacion y Referencia circular**

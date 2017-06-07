@@ -27,6 +27,9 @@ https://marketplace.visualstudio.com/items?itemName=RojanskyS.NpgsqlPostgreSQLIn
 **Get Parameters from URL y Varios**
 https://docs.angularjs.org/api/ng/service/$location
 
+**block loading**
+https://github.com/McNull/angular-block-ui
+
 ** Serializacion y Referencia circular**
 https://forums.asp.net/t/2057281.aspx?The+ObjectContent+1+type+failed+to+serialize+the+response+body+for+content+type+application+json+charset+utf+8+
 

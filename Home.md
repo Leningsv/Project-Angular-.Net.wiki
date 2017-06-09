@@ -32,7 +32,6 @@ https://github.com/McNull/angular-block-ui
 http://angular-block-ui.nullest.com/#!/examples/manual-blocking-examples
 
 **AutoMapper C#**
-
 https://dotnetcademy.net/Learn/2/Pages/2
 
 ** Serializacion y Referencia circular**

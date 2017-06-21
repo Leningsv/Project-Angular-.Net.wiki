@@ -1,5 +1,7 @@
 Welcome to the Project-Angular-.Net wiki!
 
+**Content-type: application/json; charset=utf-8 **
+
 **Customisar NavBar**
 http://work.smarchal.com/twbscolor/css/1972b8b5bed9ecf0f1fbffbb1
 

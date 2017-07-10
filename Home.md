@@ -52,5 +52,5 @@ https://forums.asp.net/t/2057281.aspx?The+ObjectContent+1+type+failed+to+seriali
 **Nota:** importar al final el ccss para obtener resultados
 
 **Instanciar objeto sin bindig**
-https://stackoverflow.com/questions/16435360/how-to-create-angular-models-from-same-prototype-without-binding
+https://docs.angularjs.org/api/ng/function/angular.copy
 

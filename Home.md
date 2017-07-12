@@ -51,6 +51,8 @@ https://forums.asp.net/t/2057281.aspx?The+ObjectContent+1+type+failed+to+seriali
 
 **Nota:** importar al final el ccss para obtener resultados
 
-**Instanciar objeto sin bindig**
+**Instanciar objeto sin bindig AngularJS**
 https://docs.angularjs.org/api/ng/function/angular.copy
+
+**Oracle.Data.Access 64bits** https://www.nuget.org/packages/odp.net.x64/
 

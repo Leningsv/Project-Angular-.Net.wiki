@@ -56,3 +56,4 @@ https://docs.angularjs.org/api/ng/function/angular.copy
 
 **Oracle.Data.Access 64bits** https://www.nuget.org/packages/odp.net.x64/
 
+**Angular $Http pasar valores sin modificar** `encodeURIComponent(data)`

@@ -59,3 +59,5 @@ https://docs.angularjs.org/api/ng/function/angular.copy
 **Angular $Http pasar valores sin modificar** `encodeURIComponent(data)`
 
 **Angular Mensages Flotantes toaster:** https://github.com/Foxandxss/angular-toastr
+
+**String a Number en la Vista (Angular):** https://docs.angularjs.org/error/ngModel/numfmt

@@ -61,3 +61,5 @@ https://docs.angularjs.org/api/ng/function/angular.copy
 **Angular Mensages Flotantes toaster:** https://github.com/Foxandxss/angular-toastr
 
 **String a Number en la Vista (Angular):** https://docs.angularjs.org/error/ngModel/numfmt
+
+**Asp.Net Token:** http://bitoftech.net/2014/06/01/token-based-authentication-asp-net-web-api-2-owin-asp-net-identity/

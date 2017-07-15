@@ -62,4 +62,4 @@ https://docs.angularjs.org/api/ng/function/angular.copy
 
 **String a Number en la Vista (Angular):** https://docs.angularjs.org/error/ngModel/numfmt
 
-**Asp.Net Token:** https://www.codeproject.com/Articles/1183150/Securing-ASP-NET-Web-API-using-Custom-Token-Based
+**Asp.Net Token:** http://www.c-sharpcorner.com/UploadFile/ff2f08/token-based-authentication-using-Asp-Net-web-api-owin-and-i/ https://www.codeproject.com/Articles/1183150/Securing-ASP-NET-Web-API-using-Custom-Token-Based

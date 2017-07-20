@@ -11,6 +11,10 @@ https://github.com/atais/angular-eonasdan-datetimepicker
 **Select**
 Nuget ui-select  https://github.com/angular-ui/ui-select/tree/v0.19.5
 
+**Select(Temas)**
+
+https://github.com/angular-ui/ui-select/wiki/ui-select
+
 **Validaciones**
 http://plnkr.co/edit/ZAaObu?p=preview
 

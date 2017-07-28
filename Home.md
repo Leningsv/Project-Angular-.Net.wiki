@@ -69,3 +69,5 @@ https://docs.angularjs.org/api/ng/function/angular.copy
 **Asp.Net Token:** http://www.c-sharpcorner.com/UploadFile/ff2f08/token-based-authentication-using-Asp-Net-web-api-owin-and-i/ https://www.codeproject.com/Articles/1183150/Securing-ASP-NET-Web-API-using-Custom-Token-Based
 
 **Tabla Angular js:** http://ng-table.com/#/pagination/demo-api
+
+**Auditoria:** http://www.c-sharpcorner.com/UploadFile/36985e/implementing-audit-trails-using-Asp-Net-mvc-actionfilters/
